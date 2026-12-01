@@ -20,7 +20,7 @@ locals {
       option_group_description = "Option group for bhb-uat SQL Server SE 2019"
       parameter_group_description = "Parameter group for bhb-uat SQL Server SE 2019"
       option_settings = {
-        value = "arn:aws:iam::188612031843:role/bhb-sql-server-backup-restore-role"
+        value = "arn:aws:iam::18852031853:role/bhb-sql-server-backup-restore-role"
             }
       domain_id              = "d-9a63565d3d"
     }
@@ -40,7 +40,7 @@ locals {
       option_group_description = "Option group for bhb-prod SQL Server 2019"
       parameter_group_description = "Parameter group for bhb-prod SQL Server 2019"
       option_settings = {
-        value = "arn:aws:iam::119317299655:role/bhb-prod-restore-testing-role"
+        value = "arn:aws:iam::189310298656:role/bhb-prod-restore-testing-role"
             }
       domain_id              = "d-9a67568d8c"
     }
